@@ -24,6 +24,11 @@ kotlin {
     }
 }
 
+sass {
+    // The plugin's default (1.54.0) has no Windows ARM64 binary.
+    version = "1.74.1"
+}
+
 tasks.compileSass {
     sourceDir = projectDir.resolve("src/main/scss")
     outputDir =
